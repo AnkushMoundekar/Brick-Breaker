@@ -1702,8 +1702,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   levels:
-  - {fileID: 11400000, guid: bd4c7f85794cd3a40b610a54877086bc, type: 2}
   - {fileID: 11400000, guid: 4827e4bc40fb204419a409467274326d, type: 2}
+  - {fileID: 11400000, guid: bd4c7f85794cd3a40b610a54877086bc, type: 2}
   - {fileID: 11400000, guid: a668b99567b6b244f97a53ada29b4ef9, type: 2}
   - {fileID: 11400000, guid: 3d739392f2cc7be438ace91f2f3a0e37, type: 2}
   normalBrickPrefab: {fileID: 818575375435908219, guid: e8e6aa8843ef94c4d8c61c4de5b0c32e, type: 3}
